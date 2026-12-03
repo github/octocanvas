@@ -199,7 +199,7 @@ src/
 
 ### GitHub Actions Workflow
 - **Main Branch**: Auto-deploys to GitHub Pages (production)
-- **Prototype Branch**: Builds but doesn't auto-deploy (safe testing)
+- **Prototype Branch**: Builds on pull requests or manual workflow runs, not on prototype pushes; GitHub Pages deployment is limited to main.
 
 ## User Experience Flow
 
@@ -282,7 +282,7 @@ npm run build
 
 ### Deployment
 - **Main Branch**: Auto-deploys to GitHub Pages (production)
-- **Prototype Branch**: Builds but doesn't auto-deploy (safe testing)
+- **Prototype Branch**: Builds on pull requests or manual workflow runs, not on prototype pushes; GitHub Pages deployment is limited to main.
 
 ### Share to X (Twitter)
 # X/Twitter Share Implementation - **IMPLEMENTED** ✅
@@ -380,7 +380,7 @@ npm run build
 
 ### Error Handling
 - Checks if avatar loaded (`avatarBase64`)
-- 10-second timeout on image load
+- The Image fallback has a 10-second image-load timeout
 - Try-catch around clipboard operations
 - Console warnings for clipboard failures
 - User-friendly error alert with fallback
