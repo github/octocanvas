@@ -380,7 +380,7 @@ npm run build
 
 ### Error Handling
 - Checks if avatar loaded (`avatarBase64`)
-- 10-second timeout on image load
+- The Image fallback has a 10-second image-load timeout
 - Try-catch around clipboard operations
 - Console warnings for clipboard failures
 - User-friendly error alert with fallback
