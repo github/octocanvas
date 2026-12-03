@@ -282,4 +282,4 @@ npm run build
 
 ### Deployment
 - **Main Branch**: Auto-deploys to GitHub Pages (production)
-- **Prototype Branch**: Builds but doesn't auto-deploy (safe testing)
+- **Prototype Branch**: Builds on pull requests or manual workflow runs, not on prototype pushes; GitHub Pages deployment is limited to main.
